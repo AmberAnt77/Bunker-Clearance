@@ -1,0 +1,13 @@
+{
+  "name": "bunker-clearance",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Bunker Clearance: 5 Rungs Down — an interactive narrative, engineering puzzle, and trivia descent game.",
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
